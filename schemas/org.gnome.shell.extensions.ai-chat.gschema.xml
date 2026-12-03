@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ai-chat"
+          path="/org/gnome/shell/extensions/ai-chat/">
+
+    <key name="provider" type="s">
+      <default>'anthropic'</default>
+      <summary>Provider preset</summary>
+      <description>One of: anthropic, openai, openrouter, gemini, ollama, custom.</description>
+    </key>
+
+    <key name="api-key" type="s">
+      <default>''</default>
+      <summary>API key</summary>
+      <description>Stored in dconf (plain text). Not needed for Ollama.</description>
+    </key>
+
+    <key name="model" type="s">
+      <default>'claude-sonnet-5-5'</default>
+      <summary>Model name</summary>
+    </key>
+
+    <key name="base-url" type="s">
+      <default>'https://api.anthropic.com/v1'</default>
+      <summary>API base URL</summary>
+      <description>Without the trailing /messages or /chat/completions.</description>
+    </key>
+
+    <key name="system-prompt" type="s">
+      <default>'You are a helpful, concise assistant living in the GNOME top panel. Keep answers short unless asked for detail.'</default>
+      <summary>System prompt</summary>
+    </key>
+
+    <key name="max-tokens" type="i">
+      <default>2048</default>
+      <range min="64" max="32768"/>
+      <summary>Max reply tokens</summary>
+      <description>Required by Anthropic; not sent to OpenAI-compatible providers.</description>
+    </key>
+
+    <key name="open-shortcut" type="as">
+      <default><![CDATA[['<Super><Shift>c']]]></default>
+      <summary>Shortcut to open the chat</summary>
+    </key>
+
+  </schema>
+</schemalist>

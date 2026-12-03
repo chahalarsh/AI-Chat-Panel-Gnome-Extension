@@ -1,0 +1,8 @@
+{
+  "uuid": "ai-chat-panel@chahalarsh.github.io",
+  "name": "AI Chat",
+  "description": "A streaming AI chatbot in the top panel. Supports Anthropic and OpenAI-compatible APIs (OpenAI, OpenRouter, Gemini, Ollama).",
+  "shell-version": ["50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.ai-chat",
+  "version": 2
+}

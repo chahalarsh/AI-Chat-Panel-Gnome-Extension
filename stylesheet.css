@@ -1,0 +1,186 @@
+/* PopupBaseMenuItem makes all text bold and grey; every text style below
+   resets weight and colour explicitly. */
+
+.ai-chat-content {
+    width: 480px;
+    spacing: 10px;
+}
+
+/* ---- header ---- */
+.ai-chat-header {
+    spacing: 6px;
+    padding: 2px 4px 10px 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-chat-title {
+    font-size: 12pt;
+    font-weight: bold;
+    color: white;
+}
+
+.ai-chat-model {
+    font-size: 9pt;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.ai-chat-flat {
+    padding: 5px 10px;
+    border-radius: 99px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.ai-chat-flat-content {
+    spacing: 6px;
+}
+
+.ai-chat-flat-label {
+    font-size: 9.5pt;
+    font-weight: normal;
+}
+
+.ai-chat-flat:hover,
+.ai-chat-flat:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: white;
+}
+
+.ai-chat-flat:active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---- history ---- */
+.ai-chat-scroll {
+    height: 400px;
+}
+
+.ai-chat-history {
+    width: 456px;
+    spacing: 12px;
+    padding: 6px 8px 6px 2px;
+}
+
+.ai-chat-hint {
+    padding: 80px 0 0 0;
+    spacing: 6px;
+}
+
+.ai-chat-hint-icon {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.ai-chat-hint-title {
+    font-size: 13pt;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.ai-chat-hint-sub {
+    font-size: 9.5pt;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+/* ---- bubbles ---- */
+.ai-chat-bubble {
+    padding: 9px 13px;
+    spacing: 4px;
+}
+
+.ai-chat-text {
+    font-size: 10.5pt;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.ai-chat-placeholder {
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.ai-chat-user {
+    background-color: #3584e4;
+    border-radius: 16px 16px 4px 16px;
+}
+
+.ai-chat-user .ai-chat-text {
+    color: white;
+}
+
+.ai-chat-assistant {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 16px 16px 16px 4px;
+}
+
+.ai-chat-error {
+    background-color: rgba(192, 28, 40, 0.35);
+    border: 1px solid rgba(224, 27, 36, 0.8);
+    border-radius: 12px;
+}
+
+.ai-chat-copy {
+    padding: 2px 6px;
+    border-radius: 8px;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.ai-chat-copy:hover,
+.ai-chat-copy:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: white;
+}
+
+/* ---- input ---- */
+.ai-chat-input-row {
+    spacing: 8px;
+}
+
+.ai-chat-input {
+    padding: 8px 14px;
+    min-height: 22px;
+    max-height: 130px;
+    border-radius: 18px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    font-weight: normal;
+    caret-color: white;
+    selection-background-color: #3584e4;
+}
+
+.ai-chat-input:focus {
+    background-color: rgba(255, 255, 255, 0.11);
+    border-color: #3584e4;
+}
+
+.ai-chat-input StLabel.hint-text {
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: normal;
+}
+
+.ai-chat-send {
+    width: 38px;
+    height: 38px;
+    border-radius: 19px;
+    background-color: #3584e4;
+    color: white;
+}
+
+.ai-chat-send:hover,
+.ai-chat-send:focus {
+    background-color: #4a93ea;
+}
+
+.ai-chat-send:active {
+    background-color: #2a6fc4;
+}
+
+.ai-chat-send-busy {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.ai-chat-send-busy:hover,
+.ai-chat-send-busy:focus {
+    background-color: rgba(255, 255, 255, 0.28);
+}
