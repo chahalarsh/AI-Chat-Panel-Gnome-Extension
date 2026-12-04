@@ -44,7 +44,7 @@ For local inference, Ollama must be installed and running, with the desired mode
 Downloaded the ZIP archive from release page and then run the command below in your terminal where you downloaded the zip file.
 
 ```
-gnome-extensions install --force ai-chatbot@chahalarsh.github.io.zip
+gnome-extensions install --force ai-chat-panel@chahalarsh.github.io.zip
 ```
 
 Then log out and log back in to your GNOME session.
@@ -54,8 +54,8 @@ Then log out and log back in to your GNOME session.
 
 Open the extension preferences:
 
-```bash
-gnome-extensions prefs ai-chatbot@chahalarsh.github.io
+```
+gnome-extensions prefs ai-chat-panel@chahalarsh.github.io
 ```
 
 The preferences window allows you to configure:
